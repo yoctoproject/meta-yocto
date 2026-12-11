@@ -8,4 +8,4 @@ KMACHINE:genericx86 ?= "common-pc"
 KMACHINE:genericx86-64 ?= "common-pc-64"
 
 KBRANCH:genericarm64 ?= "v6.18/standard/genericarm64"
-SRCREV_machine:genericarm64 ?= "c4fb83fc62161263d34646f9fc0aa00e96c30f9b"
+SRCREV_machine:genericarm64 ?= "5cf81dd57f5240d2957ca955953163583f93f8ef"
